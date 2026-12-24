@@ -3,6 +3,7 @@ title: 其實牠只是需要一間安靜的小空間
 description: >-
   朋友熱情想看貓，不小心把躲在衣櫃裡的牠抱出來，卻換來手腕上一道抓痕⋯⋯透過一個有張力的居家小故事，看見膽小貓面對訪客時的恐懼與掙扎，以及飼主該如何替牠守住安全感。
 pubDate: 2026-12-24
+heroImage: ../../assets/quiet-room-for-shy-cat/heroImage.jpg
 category: pets-life
 author: 半糖日常
 featured: false
